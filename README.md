@@ -19,6 +19,7 @@ brew tap MDS-BD/tools  # Homebrew tap name; the GitHub repository is homebrew-to
 | ---- | ----------- |
 | [`aws-tunnel`](https://github.com/MDS-BD/aws-tunnel) | SSM tunnels to private AWS services (OpenSearch, ...) without bastions or plugins |
 | [`ecr-mirror`](https://github.com/MDS-BD/ecr-mirror) | Mirror container images between ECR registries reachable through different AWS profiles |
+| [`outrunner`](https://github.com/MDS-BD/gha-outrunner) | Ephemeral GitHub Actions runners without Kubernetes; supports Docker, libvirt, and Tart |
 
 Install and upgrade with each cask's full name, `mds-bd/tools/<cask>`:
 
@@ -27,5 +28,7 @@ brew install --cask mds-bd/tools/aws-tunnel
 brew upgrade --cask mds-bd/tools/aws-tunnel
 brew install --cask mds-bd/tools/ecr-mirror
 brew upgrade --cask mds-bd/tools/ecr-mirror
+brew install --cask mds-bd/tools/outrunner
+brew upgrade --cask mds-bd/tools/outrunner
 ```
 Homebrew 7 currently reports this tap's GoReleaser-generated `postflight` deprecation ([goreleaser#6870](https://github.com/goreleaser/goreleaser/issues/6870)). It is tap-specific behavior, not a general release step. Do not edit generated casks by hand; update the source GoReleaser configuration using current documentation instead.
